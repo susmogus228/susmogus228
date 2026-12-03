@@ -158,6 +158,7 @@ Python · TF-IDF / SVM · MinHash / LSH · reproducible research
 
 | Repository | Explore |
 |---|---|
+| [pbm-catalog-diff](https://github.com/susmogus228/pbm-catalog-diff) | [Supplier reconciliation report · 8 sample SKUs](https://github.com/susmogus228/pbm-catalog-diff/blob/main/results/report.csv) |
 | [assemble-lab](https://github.com/susmogus228/assemble-lab) | [Screens and explanations](https://github.com/susmogus228/assemble-lab#what-we-measured) |
 | [grip-lab](https://github.com/susmogus228/grip-lab) | [Screens and explanations](https://github.com/susmogus228/grip-lab#explore-the-project) |
 | [sleep-scope](https://github.com/susmogus228/sleep-scope) | [Screens and explanations](https://github.com/susmogus228/sleep-scope#explore-the-workbench) |
