@@ -104,6 +104,16 @@ Kotlin · Jetpack Compose · WorkManager
 
 [Source and run instructions](https://github.com/susmogus228/microbrain-pocket) · [Application walkthrough](docs/galleries/microbrain.md) · [Static cover](assets/static/microbrain.png)
 
+## CCU Portfolio
+
+[![Student portfolio with the Almaty skyline and a featured library project](https://raw.githubusercontent.com/susmogus228/ccu-portfolio/main/docs/cover.png)](https://github.com/susmogus228/ccu-portfolio)
+
+Students can keep projects, certificates and achievements private or share selected work through a revocable link. Administrators manage groups, student accounts, submission forms and seasonal banners. The local demo includes fictional students and a Russian, Kazakh and English interface.
+
+Django · PostgreSQL · Docker Compose · JavaScript
+
+[Source and run instructions](https://github.com/susmogus228/ccu-portfolio) · [79 application screenshots](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery.md) · [Admin panel](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery/admin.md)
+
 ## Pitomo
 
 ![Pitomo project cover](assets/animated/pitomo.gif)
@@ -158,6 +168,7 @@ Python · TF-IDF / SVM · MinHash / LSH · reproducible research
 
 | Repository | Explore |
 |---|---|
+| [ccu-portfolio](https://github.com/susmogus228/ccu-portfolio) | [Student, guest and admin screens](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery.md) |
 | [pbm-catalog-diff](https://github.com/susmogus228/pbm-catalog-diff) | [Supplier reconciliation report · 8 sample SKUs](https://github.com/susmogus228/pbm-catalog-diff/blob/main/results/report.csv) |
 | [assemble-lab](https://github.com/susmogus228/assemble-lab) | [Screens and explanations](https://github.com/susmogus228/assemble-lab#what-we-measured) |
 | [grip-lab](https://github.com/susmogus228/grip-lab) | [Screens and explanations](https://github.com/susmogus228/grip-lab#explore-the-project) |

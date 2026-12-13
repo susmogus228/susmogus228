@@ -1,9 +1,10 @@
 # Application walkthroughs
 
-Captured locally on 2026-10-21. Each image shows an actual application state or a labeled presentation of executed CLI / recorded research evidence. The generated cover artwork is separate. Open an image for its original resolution.
+The original galleries were captured locally on 2026-10-21. Each image shows an actual application state or a labeled presentation of executed CLI / recorded research evidence. The generated cover artwork is separate. Open an image for its original resolution.
 
 | Project | Version | Images | Walkthrough |
 |---|---|---:|---|
+| CCU Portfolio | 2026-12-13 | 79 | [Open gallery](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery.md) |
 | IntentProbe | 0.2.0 | 3 current v2 captures | [Open gallery](https://github.com/susmogus228/intent-probe/blob/main/docs/images/README.md) |
 | RouteLab | 0.1.1 | 8 | [Open gallery](galleries/routelab.md) |
 | DemandForecast | 0.1.1 | 7 | [Open gallery](galleries/demandforecast.md) |
