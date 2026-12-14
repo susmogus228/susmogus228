@@ -118,7 +118,7 @@ Kotlin · Jetpack Compose · WorkManager
 
 ## CCU Portfolio
 
-[![Student portfolio with the Almaty skyline and a featured library project](https://raw.githubusercontent.com/susmogus228/ccu-portfolio/main/docs/cover.png)](https://github.com/susmogus228/ccu-portfolio)
+[![CCU Portfolio. A folder of student projects against the Almaty skyline](https://raw.githubusercontent.com/susmogus228/ccu-portfolio/main/docs/ccu-portfolio-banner.png)](https://github.com/susmogus228/ccu-portfolio)
 
 Students can keep projects, certificates and achievements private or share selected work through a revocable link. Administrators manage groups, student accounts, submission forms and seasonal banners. The local demo includes fictional students and a Russian, Kazakh and English interface.
 
