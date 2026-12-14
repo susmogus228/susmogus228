@@ -4,6 +4,7 @@ The original galleries were captured locally on 2026-10-21. Each image shows an 
 
 | Project | Version | Images | Walkthrough |
 |---|---|---:|---|
+| FORMA | 2026-12-14 | 4 | [Open gallery](https://github.com/susmogus228/forma-evolution/blob/main/docs/gallery.md) |
 | CCU Portfolio | 2026-12-13 | 79 | [Open gallery](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery.md) |
 | IntentProbe | 0.2.0 | 3 current v2 captures | [Open gallery](https://github.com/susmogus228/intent-probe/blob/main/docs/images/README.md) |
 | RouteLab | 0.1.1 | 8 | [Open gallery](galleries/routelab.md) |

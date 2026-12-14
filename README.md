@@ -10,6 +10,18 @@ You can explore the source, run the applications on your own machine and inspect
 
 [Letter of recommendation from Nihao Study](docs/recommendations/nihao-study-2026.pdf) · November 2026
 
+## FORMA
+
+[![A two-wheel creature crossing the ten-metre line in the FORMA simulator](https://raw.githubusercontent.com/susmogus228/forma-evolution/main/docs/images/forma.png)](https://github.com/susmogus228/forma-evolution)
+
+Can a mechanical creature evolve a body that can finish a 10 m course on a fixed energy budget? Each generation assembles 32 bodies from a catalog of 44 modules. The viewer shows the choices behind a build, its energy costs and its motion.
+
+Python · MuJoCo · Three.js · Blender · evolutionary robotics
+
+**Recorded trials.** A leader on flat rubber finished in 8.28 s. On concrete another ran out of energy at 2.95 m. Both genomes are included for replay. These two cases do not establish the effect of a surface or a selection rule across populations.
+
+[Source and run instructions](https://github.com/susmogus228/forma-evolution) · [Application screenshots](https://github.com/susmogus228/forma-evolution/blob/main/docs/gallery.md) · [Experiment notes](https://github.com/susmogus228/forma-evolution/blob/main/docs/experiment.md)
+
 ## AssembleLab
 
 ![AssembleLab project cover: illustrated robot stacking blocks](https://raw.githubusercontent.com/susmogus228/assemble-lab/main/docs/images/assemblelab-banner.png)
@@ -168,6 +180,7 @@ Python · TF-IDF / SVM · MinHash / LSH · reproducible research
 
 | Repository | Explore |
 |---|---|
+| [forma-evolution](https://github.com/susmogus228/forma-evolution) | [Assembly, motion, energy and failure cases](https://github.com/susmogus228/forma-evolution/blob/main/docs/gallery.md) |
 | [ccu-portfolio](https://github.com/susmogus228/ccu-portfolio) | [Student, guest and admin screens](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery.md) |
 | [pbm-catalog-diff](https://github.com/susmogus228/pbm-catalog-diff) | [Supplier reconciliation report · 8 sample SKUs](https://github.com/susmogus228/pbm-catalog-diff/blob/main/results/report.csv) |
 | [assemble-lab](https://github.com/susmogus228/assemble-lab) | [Screens and explanations](https://github.com/susmogus228/assemble-lab#what-we-measured) |
@@ -188,7 +201,7 @@ Python · TF-IDF / SVM · MinHash / LSH · reproducible research
 
 Follow each repository's README to run it locally. Published source does not provide a permanently running backend.
 
-Pitomo and MicroBrain currently use a Russian interface; their English guides explain the controls. The AI projects use English. UnknownVision exposes substantial reliability failures on larger photos, so its gallery includes unsuccessful results. The generated banners illustrate project themes and contain no measured results.
+FORMA, Pitomo and MicroBrain use a Russian interface. Their English guides explain the controls. UnknownVision exposes substantial reliability failures on larger photos, so its gallery includes unsuccessful results. The generated banners illustrate project themes and contain no measured results.
 
 [Motion / accessibility](docs/MOTION.md) · [Sources](docs/SOURCES.md) · [Coverage and language review](docs/ENGLISH_REVIEW.md)
 
