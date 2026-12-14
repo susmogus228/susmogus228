@@ -12,7 +12,7 @@ You can explore the source, run the applications on your own machine and inspect
 
 ## FORMA
 
-[![A two-wheel creature crossing the ten-metre line in the FORMA simulator](https://raw.githubusercontent.com/susmogus228/forma-evolution/main/docs/images/forma.png)](https://github.com/susmogus228/forma-evolution)
+[![FORMA. A wheel lines up with the drive hub of a modular robot](https://raw.githubusercontent.com/susmogus228/forma-evolution/main/docs/images/forma-banner.png)](https://github.com/susmogus228/forma-evolution)
 
 Can a mechanical creature evolve a body that can finish a 10 m course on a fixed energy budget? Each generation assembles 32 bodies from a catalog of 44 modules. The viewer shows the choices behind a build, its energy costs and its motion.
 
