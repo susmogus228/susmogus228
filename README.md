@@ -180,6 +180,7 @@ Python · TF-IDF / SVM · MinHash / LSH · reproducible research
 
 | Repository | Explore |
 |---|---|
+| [screenshot-to-verified-fix](https://github.com/susmogus228/screenshot-to-verified-fix) | [Free agent skill · Reproduce a UI bug, compare browser captures and keep a regression test](https://github.com/susmogus228/screenshot-to-verified-fix#try-the-included-example) |
 | [forma-evolution](https://github.com/susmogus228/forma-evolution) | [Assembly, motion, energy and failure cases](https://github.com/susmogus228/forma-evolution/blob/main/docs/gallery.md) |
 | [ccu-portfolio](https://github.com/susmogus228/ccu-portfolio) | [Student, guest and admin screens](https://github.com/susmogus228/ccu-portfolio/blob/main/docs/gallery.md) |
 | [pbm-catalog-diff](https://github.com/susmogus228/pbm-catalog-diff) | [Supplier reconciliation report · 8 sample SKUs](https://github.com/susmogus228/pbm-catalog-diff/blob/main/results/report.csv) |
